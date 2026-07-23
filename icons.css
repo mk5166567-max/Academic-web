@@ -1,0 +1,99 @@
+:root {
+  --icon-primary: #1f5eff;
+  --icon-secondary: #1039a5;
+}
+
+.inline-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.05em;
+  height: 1.05em;
+  margin-right: 0.35rem;
+  color: var(--icon-primary);
+  flex-shrink: 0;
+}
+
+.inline-icon svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  fill: currentColor;
+}
+
+.social-link-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 0.8rem;
+  color: #ffffff;
+  background: linear-gradient(135deg, var(--icon-primary), var(--icon-secondary));
+  box-shadow: 0 8px 18px rgba(31, 94, 255, 0.18);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.social-link-icon:hover,
+.social-link-icon:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(31, 94, 255, 0.24);
+}
+
+.social-link-icon svg {
+  width: 1rem;
+  height: 1rem;
+  fill: currentColor;
+}
+
+/* Future Icon Style - for upcoming features and notifications */
+.future-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.2em;
+  height: 1.2em;
+  margin-right: 0.4rem;
+  color: #ff6b6b;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.future-icon svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  fill: currentColor;
+}
+
+.future-icon::after {
+  content: "NEW";
+  position: absolute;
+  top: -0.4rem;
+  right: -0.4rem;
+  background: #ff6b6b;
+  color: #ffffff;
+  font-size: 0.5rem;
+  font-weight: 700;
+  padding: 0.1rem 0.3rem;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.future-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.3rem 0.6rem;
+  background: linear-gradient(135deg, #ff6b6b, #ffa500);
+  color: #ffffff;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.future-badge:hover {
+  opacity: 0.9;
+}

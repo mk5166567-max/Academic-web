@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Newlex Online Test</title>
+    <meta
+      name="description"
+      content="Take a sample online test at Newlex Educational Hub."
+    />
+    <meta name="theme-color" content="#0f172a" />
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+    <link rel="apple-touch-icon" href="images/logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="icons.css" />
+    <link rel="stylesheet" href="online-test.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav container">
+        <a href="Newlex-home.html" class="brand">
+          <img src="images/logo.svg" alt="Newlex Educational Hub logo" class="brand-logo" />
+          <span>Newlex Educational Hub</span>
+        </a>
+        <div class="nav-links">
+          <a href="Newlex-home.html#home"><span><i class="fa-solid fa-house"></i></span> Home</a>
+          <a href="about.html"><span><i class="fa-solid fa-info-circle"></i></span> About Us</a>
+          <a href="online-test.html"><span><i class="fa-brands fa-free-code-camp"></i></span> Online Test</a>
+          <a href="contact.html"><span><i class="fa-solid fa-phone"></i></span> Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="test-page">
+      <section class="container quiz-shell">
+        <div class="section-heading">
+          <p class="eyebrow">Online Test</p>
+          <h1>Choose a subject and start your test</h1>
+          <p class="lead">
+            Pick a subject, explore chapter-wise practice, and begin your test instantly.
+          </p>
+        </div>
+
+        <div id="subject-grid" class="subject-grid">
+          <article class="subject-card">
+            <h3>Physics</h3>
+            <p class="subject-note">15 MCQs • 1 mark each</p>
+            <ul class="chapter-list">
+              <li class="chapter-item"><span>Chapter 1: Motion</span><button class="btn btn-small start-btn" data-subject="Physics" data-chapter="Motion">Start Test</button></li>
+              <li class="chapter-item"><span>Chapter 2: Force</span><button class="btn btn-small start-btn" data-subject="Physics" data-chapter="Force">Start Test</button></li>
+              <li class="chapter-item"><span>Chapter 3: Energy</span><button class="btn btn-small start-btn" data-subject="Physics" data-chapter="Energy">Start Test</button></li>
+            </ul>
+          </article>
+          <article class="subject-card">
+            <h3>Chemistry</h3>
+            <p class="subject-note">15 MCQs • 1 mark each</p>
+            <ul class="chapter-list">
+              <li class="chapter-item"><span>Chapter 1: Matter</span><button class="btn btn-small start-btn" data-subject="Chemistry" data-chapter="Matter">Start Test</button></li>
+              <li class="chapter-item"><span>Chapter 2: Acids and Bases</span><button class="btn btn-small start-btn" data-subject="Chemistry" data-chapter="Acids and Bases">Start Test</button></li>
+              <li class="chapter-item"><span>Chapter 3: Mole Concept</span><button class="btn btn-small start-btn" data-subject="Chemistry" data-chapter="Mole Concept">Start Test</button></li>
+            </ul>
+          </article>
+          <article class="subject-card">
+            <h3>Mathematics</h3>
+            <p class="subject-note">15 MCQs • 1 mark each</p>
+            <ul class="chapter-list">
+              <li class="chapter-item"><span>Chapter 1: Algebra</span><button class="btn btn-small start-btn" data-subject="Mathematics" data-chapter="Algebra">Start Test</button></li>
+              <li class="chapter-item"><span>Chapter 2: Geometry</span><button class="btn btn-small start-btn" data-subject="Mathematics" data-chapter="Geometry">Start Test</button></li>
+              <li class="chapter-item"><span>Chapter 3: Statistics</span><button class="btn btn-small start-btn" data-subject="Mathematics" data-chapter="Statistics">Start Test</button></li>
+            </ul>
+          </article>
+          <article class="subject-card">
+            <h3>English</h3>
+            <p class="subject-note">15 MCQs • 1 mark each</p>
+            <ul class="chapter-list">
+              <li class="chapter-item"><span>Chapter 1: Grammar</span><button class="btn btn-small start-btn" data-subject="English" data-chapter="Grammar">Start Test</button></li>
+              <li class="chapter-item"><span>Chapter 2: Vocabulary</span><button class="btn btn-small start-btn" data-subject="English" data-chapter="Vocabulary">Start Test</button></li>
+              <li class="chapter-item"><span>Chapter 3: Comprehension</span><button class="btn btn-small start-btn" data-subject="English" data-chapter="Comprehension">Start Test</button></li>
+            </ul>
+          </article>
+        </div>
+
+        <div id="quiz-area" class="quiz-card hidden">
+          <p class="quiz-label">Chapter Test</p>
+          <p id="quiz-progress" class="quiz-progress">Select a chapter to begin.</p>
+          <h3 id="question">Question will appear here.</h3>
+          <div id="options" class="options"></div>
+          <p id="feedback" class="feedback"></p>
+          <div class="actions">
+            <button id="next-btn" class="btn btn-primary">Next Question</button>
+            <button id="retry-btn" class="btn btn-secondary hidden">Try Another Chapter</button>
+            <a href="Newlex-home.html" class="btn btn-secondary">Back to Home</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <h3>Newlex Educational Hub</h3>
+          <p>Excellence in education, guided with care.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="Newlex-home.html#home"><span><i class="fa-solid fa-house"></i></span> Home</a>
+          <a href="about.html"><span><i class="fa-solid fa-info-circle"></i></span> About Us</a>
+          <a href="online-test.html"><span><i class="fa-brands fa-free-code-camp"></i></span> Online Test</a>
+          <a href="contact.html"><span><i class="fa-solid fa-phone"></i></span> Contact</a>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p><span class="inline-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a8 8 0 0 0-8 8c0 4.4 3.6 7.7 8 9.8 4.4-2.1 8-5.4 8-9.8a8 8 0 0 0-8-8Zm0 3a3 3 0 1 1 0 6 3 3 0 0 1 0-6Z"/></svg></span> <a href="https://www.google.com/maps/search/?api=1&query=Hyderabad+Pakistan" target="_blank" rel="noopener noreferrer">Hyderabad, Pakistan</a></p>
+          <p><span class="inline-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 2v.4l6 4 6-4V6H6Zm12 2.4-5.4 3.6-5.4-3.6V16h10V8.4Z"/></svg></span> +92 3153361296</p>
+          <p><span class="inline-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm1 3v2h8V6H8Zm0 4v2h8v-2H8Zm0 4v2h5v-2H8Z"/></svg></span> Newlexacademi@gmail.com</p>
+        </div>
+        <div class="footer-social">
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="https://www.instagram.com/yourusername" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@yourusername" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="https://www.facebook.com/yourusername" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© 2026 Newlex Educational Hub. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="online-test.js"></script>
+  </body>
+</html>

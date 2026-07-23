@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Newlex Educational Hub</title>
+    <meta
+      name="description"
+      content="Newlex Educational Hub is a modern learning platform for students seeking expert coaching and online tests."
+    />
+    <meta name="theme-color" content="#0f172a" />
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+    <link rel="apple-touch-icon" href="images/logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="icons.css" />
+    <link rel="stylesheet" href="Newlex-home.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav container">
+        <div class="brand-wrap">
+          <a href="#home" class="brand">
+            <img src="images/logo.svg" alt="Newlex Educational Hub logo" class="brand-logo" />
+            <span>Newlex Educational Hub</span>
+          </a>
+          <button class="menu-toggle" id="menuToggle" type="button" aria-controls="sidePanel" aria-expanded="false">
+            ☰ Menu
+          </button>
+        </div>
+        <div class="nav-links">
+          <a href="#home"><span><i class="fa-solid fa-house"></i></span> Home</a>
+          <a href="#classes"><span>
+            <i class="fa-solid fa-graduation-cap"></i></span> Classes</a>
+          <div class="dropdown">
+            <a href="#classes" class="dropbtn"><span><i class="fa-brands fa-leanpub"></i></span> Subjects ▾</a>
+            <div class="dropdown-content">
+              <a href="physics.html"><span><i class="fa-solid fa-flask"></i></span> Physics</a>
+              <a href="chemistry.html"><span><i class="fa-solid fa-vial"></i></span> Chemistry</a>
+              <a href="mathematics.html"><span><i class="fa-solid fa-calculator"></i></span> Mathematics</a>
+              <a href="english.html"><span><i class="fa-solid fa-book"></i></span> English</a>
+              <a href="biology.html"><span><i class="fa-solid fa-dna"></i></span> Biology</a>
+              <a href="computer.html"><span><i class="fa-solid fa-laptop"></i></span> Computer</a>
+              <a href="sindh.html"><span><i class="fa-solid fa-map-marker-alt"></i></span> Sindh</a>
+              <a href="islamiyat.html"><span><i class="fa-solid fa-mosque"></i></span> Islamiyat</a>
+              <a href="pakistan.html"><span><i class="fa-solid fa-flag"></i></span> Pakistan Studies</a>
+            </div>
+          </div>
+           <a href="online-test.html"><span><i class="fa-brands fa-free-code-camp"></i></span> Online Test</a>
+           <a href="contact.html"><span><i class="fa-solid fa-phone"></i></span> Contact</a>
+          </div>
+       </nav>
+     </header>
+
+    <div class="side-panel-overlay" id="sidePanelOverlay"></div>
+    <aside class="side-panel" id="sidePanel" aria-label="Quick access panel">
+      <div class="side-panel-head">
+        <h3>Quick Access</h3>
+        <button class="close-panel" id="closePanel" type="button" aria-label="Close quick access">✕</button>
+      </div>
+      <label class="panel-search" for="panelSearch">
+        <span>Search subjects or pages</span>
+        <input id="panelSearch" type="search" placeholder="Try physics, test, contact..." />
+      </label>
+      <div class="panel-results" id="panelResults">
+        <a href="#home" data-keywords="home welcome start overview">Home</a>
+        <a href="#classes" data-keywords="classes class 9th 10th 11th 12th">Classes</a>
+        <a href="physics.html" data-keywords="physics science chapter notes pdf">Physics</a>
+        <a href="chemistry.html" data-keywords="chemistry science chapter notes pdf">Chemistry</a>
+        <a href="mathematics.html" data-keywords="mathematics math chapter notes pdf">Mathematics</a>
+        <a href="english.html" data-keywords="english grammar vocabulary writing">English</a>
+        <a href="biology.html" data-keywords="biology life science chapter notes">Biology</a>
+        <a href="computer.html" data-keywords="computer digital skills ms word excel internet">Computer</a>
+        <a href="sindh.html" data-keywords="sindh history culture province">Sindh</a>
+        <a href="islamiyat.html" data-keywords="islamiyat islamic studies religion">Islamiyat</a>
+        <a href="pakistan.html" data-keywords="pakistan studies history constitution">Pakistan Studies</a>
+        <a href="online-test.html" data-keywords="online test mcq quiz exam result">Online Test</a>
+        <a href="about.html" data-keywords="about us institution coaching">About Us</a>
+        <a href="contact.html" data-keywords="contact phone address location">Contact</a>
+      </div>
+    </aside>
+
+    <main>
+     
+
+      <section id="classes" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Our Classes</p>
+            <h2>Choose a class and open the subjects that matter</h2>
+            <p class="lead">Each class section includes subject pages with chapter lists and PDF resources.</p>
+          </div>
+
+          <div class="class-grid">
+<article class="class-card">
+              <h3>Class 9th</h3>
+              <p>Strong foundations for school success and exam confidence.</p>
+              <div class="subject-pill-group">
+                <a href="physics.html"><span><i class="fa-solid fa-flask"></i></span> Physics</a>
+                <a href="chemistry.html"><span><i class="fa-solid fa-vial"></i></span> Chemistry</a>
+                <a href="mathematics.html"><span><i class="fa-solid fa-calculator"></i></span> Math</a>
+                <a href="english.html"><span><i class="fa-solid fa-book"></i></span> English</a>
+                <a href="biology.html"><span><i class="fa-solid fa-dna"></i></span> Biology</a>
+                <a href="computer.html"><span><i class="fa-solid fa-laptop"></i></span> Computer</a>
+              </div>
+              <a href="online-test.html" class="btn btn-primary" style="margin-top: 1rem;">Start Test</a>
+            </article>
+
+            <article class="class-card">
+              <h3>Class 10th</h3>
+              <p>Focused revision for board preparation and smart practice.</p>
+              <div class="subject-pill-group">
+                <a href="physics.html"><span><i class="fa-solid fa-flask"></i></span> Physics</a>
+                <a href="chemistry.html"><span><i class="fa-solid fa-vial"></i></span> Chemistry</a>
+                <a href="mathematics.html"><span><i class="fa-solid fa-calculator"></i></span> Math</a>
+                <a href="english.html"><span><i class="fa-solid fa-book"></i></span> English</a>
+                <a href="biology.html"><span><i class="fa-solid fa-dna"></i></span> Biology</a>
+                <a href="sindh.html"><span><i class="fa-solid fa-map-marker-alt"></i></span> Sindh</a>
+              </div>
+              <a href="online-test.html" class="btn btn-primary" style="margin-top: 1rem;">Start Test</a>
+            </article>
+
+            <article class="class-card">
+              <h3>Class 11th</h3>
+              <p>Advanced concepts and subject-wise preparation for future goals.</p>
+              <div class="subject-pill-group">
+                <a href="physics.html"><span><i class="fa-solid fa-flask"></i></span> Physics</a>
+                <a href="chemistry.html"><span><i class="fa-solid fa-vial"></i></span> Chemistry</a>
+                <a href="mathematics.html"><span><i class="fa-solid fa-calculator"></i></span> Math</a>
+                <a href="english.html"><span><i class="fa-solid fa-book"></i></span> English</a>
+                <a href="islamiyat.html"><span><i class="fa-solid fa-mosque"></i></span> Islamiyat</a>
+                <a href="pakistan.html"><span><i class="fa-solid fa-flag"></i></span> Pakistan</a>
+              </div>
+            </article>
+
+            <article class="class-card">
+              <h3>Class 12th</h3>
+              <p>Exam-ready content, confidence-building tests, and custom revision.</p>
+              <div class="subject-pill-group">
+                <a href="physics.html"><span><i class="fa-solid fa-flask"></i></span> Physics</a>
+                <a href="chemistry.html"><span><i class="fa-solid fa-vial"></i></span> Chemistry</a>
+                <a href="mathematics.html"><span><i class="fa-solid fa-calculator"></i></span> Math</a>
+                <a href="biology.html"><span><i class="fa-solid fa-dna"></i></span> Biology</a>
+                <a href="computer.html"><span><i class="fa-solid fa-laptop"></i></span> Computer</a>
+                <a href="pakistan.html"><span><i class="fa-solid fa-flag"></i></span> Pakistan</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section test-section">
+        <div class="container test-section-card">
+          <div>
+            <p class="eyebrow">Practice Test</p>
+            <h2>Start a chapter-based test below the study section</h2>
+            <p class="lead">Take MCQs, check your score, and improve step by step with instant feedback.</p>
+          </div>
+          <div class="test-actions">
+            <a href="online-test.html" class="btn btn-primary">Start Test</a>
+            <a href="#home" class="btn btn-secondary">Back to Top</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="class-dive" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Class Dive</p>
+            <h2>Dive deep into your class subjects</h2>
+            <p class="lead">Explore comprehensive chapter-wise notes, practice exercises, and expert guidance for your selected class.</p>
+          </div>
+          <div class="class-dive-grid">
+            <article class="dive-card">
+              <span class="dive-icon"><i class="fa-solid fa-book-open"></i></span>
+              <h3>Chapter Notes</h3>
+              <p>Detailed notes for each chapter to help you understand concepts clearly.</p>
+            </article>
+            <article class="dive-card">
+              <span class="dive-icon"><i class="fa-solid fa-pen"></i></span>
+              <h3>Practice Tests</h3>
+              <p>Chapter-based MCQs to test your knowledge and track progress.</p>
+            </article>
+            <article class="dive-card">
+              <span class="dive-icon"><i class="fa-solid fa-file-pdf"></i></span>
+              <h3>PDF Resources</h3>
+              <p>Downloadable PDF notes and study materials for offline learning.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <h3>Newlex Educational Hub</h3>
+          <p>Excellence in education, guided with care.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="online-test.html">Online Test</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p><span class="inline-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a8 8 0 0 0-8 8c0 4.4 3.6 7.7 8 9.8 4.4-2.1 8-5.4 8-9.8a8 8 0 0 0-8-8Zm0 3a3 3 0 1 1 0 6 3 3 0 0 1 0-6Z"/></svg></span> <a href="https://www.google.com/maps/search/?api=1&query=Hyderabad+Pakistan" target="_blank" rel="noopener noreferrer">Hyderabad, Pakistan</a></p>
+          <p><span class="inline-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 2v.4l6 4 6-4V6H6Zm12 2.4-5.4 3.6-5.4-3.6V16h10V8.4Z"/></svg></span> +92 3153361296</p>
+          <p><span class="inline-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm1 3v2h8V6H8Zm0 4v2h8v-2H8Zm0 4v2h5v-2H8Z"/></svg></span> Newlexacademi@gmail.com</p>
+        </div>
+        <div class="footer-social">
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="https://www.instagram.com/yourusername" target="_blank" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.tiktok.com/@yourusername" target="_blank" aria-label="TikTok">
+              <i class="fab fa-tiktok"></i>
+            </a>
+            <a href="https://www.facebook.com/yourusername" target="_blank" aria-label="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© 2026 Newlex Educational Hub. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      const menuToggle = document.getElementById('menuToggle');
+      const sidePanel = document.getElementById('sidePanel');
+      const closePanel = document.getElementById('closePanel');
+      const overlay = document.getElementById('sidePanelOverlay');
+      const searchInput = document.getElementById('panelSearch');
+      const resultLinks = Array.from(document.querySelectorAll('#panelResults a'));
+
+      const openPanel = () => {
+        sidePanel.classList.add('open');
+        overlay.classList.add('show');
+        menuToggle.setAttribute('aria-expanded', 'true');
+      };
+
+      const closePanelView = () => {
+        sidePanel.classList.remove('open');
+        overlay.classList.remove('show');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      };
+
+      menuToggle.addEventListener('click', () => {
+        sidePanel.classList.contains('open') ? closePanelView() : openPanel();
+      });
+
+      closePanel.addEventListener('click', closePanelView);
+      overlay.addEventListener('click', closePanelView);
+
+      resultLinks.forEach((link) => {
+        link.addEventListener('click', closePanelView);
+      });
+
+      searchInput.addEventListener('input', (event) => {
+        const query = event.target.value.trim().toLowerCase();
+        let visibleCount = 0;
+
+        resultLinks.forEach((link) => {
+          const text = (link.textContent + ' ' + (link.dataset.keywords || '')).toLowerCase();
+          const matches = text.includes(query);
+          link.style.display = matches ? 'flex' : 'none';
+          if (matches) visibleCount += 1;
+        });
+
+        if (!query) {
+          resultLinks.forEach((link) => {
+            link.style.display = 'flex';
+          });
+        }
+      });
+    </script>
+
+    <!-- PDF Viewer Modal -->
+    <div class="pdf-modal-overlay" id="pdfModalOverlay">
+      <div class="pdf-modal" id="pdfModal">
+        <div class="pdf-modal-header">
+          <h3 id="pdfTitle">PDF Viewer</h3>
+          <div class="pdf-modal-actions">
+            <button class="pdf-modal-btn" id="fullscreenBtn">Fullscreen</button>
+            <button class="pdf-modal-btn primary" id="downloadBtn">Download</button>
+            <button class="pdf-modal-close" id="closePdfModal" aria-label="Close PDF viewer">✕</button>
+          </div>
+        </div>
+        <div class="pdf-modal-content">
+          <iframe id="pdfFrame" src="" title="PDF Viewer"></iframe>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // PDF Viewer Functionality
+      const pdfModalOverlay = document.getElementById('pdfModalOverlay');
+      const pdfModal = document.getElementById('pdfModal');
+      const pdfFrame = document.getElementById('pdfFrame');
+      const pdfTitle = document.getElementById('pdfTitle');
+      const fullscreenBtn = document.getElementById('fullscreenBtn');
+      const downloadBtn = document.getElementById('downloadBtn');
+      const closePdfModal = document.getElementById('closePdfModal');
+      let currentPdfUrl = '';
+
+      // Open PDF in modal
+      function openPdf(url, title) {
+        currentPdfUrl = url;
+        pdfFrame.src = url;
+        pdfTitle.textContent = title || 'PDF Viewer';
+        pdfModalOverlay.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      }
+
+      // Close PDF modal
+      function closePdf() {
+        pdfModalOverlay.classList.remove('active');
+        pdfFrame.src = '';
+        document.body.style.overflow = '';
+      }
+
+      // Toggle fullscreen
+      function toggleFullscreen() {
+        pdfModal.classList.toggle('fullscreen');
+        if (pdfModal.classList.contains('fullscreen')) {
+          fullscreenBtn.textContent = 'Exit Fullscreen';
+        } else {
+          fullscreenBtn.textContent = 'Fullscreen';
+        }
+      }
+
+      // Download PDF
+      function downloadPdf() {
+        if (currentPdfUrl) {
+          const a = document.createElement('a');
+          a.href = currentPdfUrl;
+          a.download = '';
+          a.click();
+        }
+      }
+
+      // Event listeners
+      closePdfModal.addEventListener('click', closePdf);
+      fullscreenBtn.addEventListener('click', toggleFullscreen);
+      downloadBtn.addEventListener('click', downloadPdf);
+      pdfModalOverlay.addEventListener('click', (e) => {
+        if (e.target === pdfModalOverlay) closePdf();
+      });
+
+      // Handle PDF links
+      document.querySelectorAll('a[href$=".pdf"], a[href*=".pdf"]').forEach(link => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          const url = link.href;
+          const title = link.closest('article')?.querySelector('h3')?.textContent || 'PDF Document';
+          openPdf(url, title);
+        });
+      });
+    </script>
+  </body>
+</html>
